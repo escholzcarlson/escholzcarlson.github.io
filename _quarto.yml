@@ -8,6 +8,9 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - publications.qmd
+      - labs.qmd
+      - fun_pictures.qmd
 
 format:
   html:

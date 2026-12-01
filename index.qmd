@@ -1,11 +1,17 @@
 ---
-title: "escholzcarlson.github.io"
+title: "Eva Scholz-Carlson"
+about:
+  template: jolla
+  image: images/headshot_2023.jpeg
+  links:
+  - icon: github
+    text: Github
+    href: https://github.com/escholzcarlson
+    
 ---
 
-This is a Quarto website.
+**PhD Student at the University of British Columbia**
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+#### Education:
 
-```{r}
-1 + 1
-```
+Barnard College of Columbia University, B.A. in Biochemistry, 2024
