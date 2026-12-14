@@ -1,0 +1,6 @@
+---
+title: "Ribeiro Lab"
+format: html
+---
+
+![Muscle expressing mCherry in 10 um female fly section](images/MUSCLE_mef2-mcherry_s41_5x.jpg)

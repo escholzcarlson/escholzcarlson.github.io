@@ -3,22 +3,38 @@ project:
   output-dir: docs
 
 website:
-  title: "Eva Rose Scholz-Carlson"
+  title: " "
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - publications.qmd
       - labs.qmd
-      - fun_pictures.qmd
+      - sidebar:gallery
 
+  sidebar:
+    - id: gallery
+      title: "Gallery"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+        - fernandez.qmd
+        - ribeiro.qmd
+  
+  favicon: images/fly.png
+      
 format:
   html:
     theme:
-      - cosmo
+      - lux
       - brand
     css: styles.css
     toc: true
+    
 
 
 

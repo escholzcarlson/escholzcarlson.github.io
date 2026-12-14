@@ -1,9 +1,57 @@
 [
   {
+    "objectID": "PDF_paper.html",
+    "href": "PDF_paper.html",
+    "title": "Circadian rhythms are more resilient to pacemaker neuron disruption in female Drosophila",
+    "section": "",
+    "text": "Abstract:\nThe circadian system regulates the timing of multiple molecular, physiological, metabolic, and behavioral phenomena. In Drosophila, as in other species, most of the research on how the timekeeping system in the brain controls the timing of behavioral outputs has been conducted in males, or sex has not been included as a biological variable. A critical set of circadian pacemaker neurons in Drosophila release the neuropeptide pigment-dispersing factor (PDF), which functions as a key output factor in the network with complex effects on other clock neurons. Lack of Pdf or its receptor, PdfR, results in most flies displaying arrhythmicity in activity–rest cycles under constant conditions. However, our results show that female circadian rhythms are less affected by mutations in both Pdf and PdfR. CRISPR-Cas9-mediated mutagenesis of Pdf, specifically in ventral lateral neurons (LNvs), also has a greater effect on male rhythms. We tested the influence of M-cells on the circadian network and showed that speeding up the molecular clock specifically in M-cells led to sexually dimorphic phenotypes, with a more pronounced effect on male rhythmic behavior. Our results suggest that the female circadian system is more resilient to manipulations of M-cells and the PDF pathway, suggesting that circadian timekeeping is more distributed across the clock neuron network in females."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Note\n\n\n\nPage last updated December 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCircadian rhythms are more resilient to pacemaker neuron disruption in female Drosophila\n\n\n\n\n\n\n\n\n\n\nMay 6, 2025\n\n\nAishwarya R. Iyer, Eva Scholz-Carlson, Evandra Bell, Grace Biondi, Shlesha Richhariya, and Maria P. Fernández\n\n\n\n\n\n\n\n\n\n\n\n\nSynaptic targets of circadian clock neurons influence core clock parameters\n\n\n\n\n\n\n\n\n\n\nSep 3, 2025\n\n\nEva Scholz-Carlson, Aishwarya R. Iyer, Aljoscha Nern, John Ewer, and Maria P. Fernández\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "labs.html",
+    "href": "labs.html",
+    "title": "Labs",
+    "section": "",
+    "text": "Lab\nLocation\nDates\n\n\n\n\nRideout Lab\nUniveristy of British Columbia\nSeptember 2026 - Present\n\n\nRibeiro Lab\nChampalimaud Institute for the Unknown, Portugal\nJanuary 2025 - July 2026\n\n\nFernández Lab\nBarnard College (NY), Indiana University\nMay 2021 - December 2024"
+  },
+  {
+    "objectID": "SLP316_paper.html",
+    "href": "SLP316_paper.html",
+    "title": "Synaptic targets of circadian clock neurons influence core clock parameters",
+    "section": "",
+    "text": "Abstract:\nNeuronal connectivity in the circadian clock network is essential for robust endogenous timekeeping. In the Drosophila circadian clock network, the small ventral lateral neurons (sLNvs) serve as critical pacemakers. Peptidergic communication mediated by the neuropeptide Pigment Dispersing Factor (PDF), released by sLNvs, has been well characterized. In contrast, little is known about the role of the synaptic connections that sLNvs form with downstream neurons. Connectomic analyses revealed that the sLNvs form strong synaptic connections with previously uncharacterized neurons called superior lateral protocerebrum 316 (SLP316). Here, we show that silencing the synaptic output from the SLP316 neurons via tetanus toxin expression shortened the free-running period, whereas hyperexciting them by expressing the bacterial voltage-gated sodium channel resulted in period lengthening. Under light-dark cycles, silencing SLP316 neurons caused lower daytime activity and higher daytime sleep. Our results reveal that the main postsynaptic partners of key Drosophila pacemaker neurons are a nonclock neuronal cell type that regulates the timing of sleep and activity."
+  },
+  {
+    "objectID": "ribeiro.html",
+    "href": "ribeiro.html",
+    "title": "Ribeiro Lab",
+    "section": "",
+    "text": "Muscle expressing mCherry in 10 um female fly section",
+    "crumbs": [
+      "Ribeiro Lab"
+    ]
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Eva Scholz-Carlson",
     "section": "",
-    "text": "Graduate Student at the University of British Columbia\n\nEducation:\nBarnard College of Columbia University, B.A. in Biochemistry, 2024"
+    "text": "Eva is a PhD Student at the University of British Columbia researching sex differences in neuronal metabolism. She’s currently fascinated by how neurons are able to meet the metabolic demand of maintaining long structures and high synaptic and peptidergic activity. Outside of lab, you can find her composing music or playing cello, and doing Brazilian Jiu Jitsu.\n\nEducation:\nBarnard College of Columbia University, B.A. in Biochemistry, 2024\n\n\nResearch experience:\nResearch Assistant, Fernández Lab, Barnard College\nResearch Associate, Fernández Lab, Indiana University Bloomington\nResearch Technician, Ribeiro Lab, Champalimaud Institute for the Unknown, Portugal\nPhD Student, Rideout Lab, University of British Columbia"
+  },
+  {
+    "objectID": "fernandez.html",
+    "href": "fernandez.html",
+    "title": "Fernández Lab",
+    "section": "",
+    "text": "SLP316 neurons in 1 day old male fly",
+    "crumbs": [
+      "Fernández Lab"
+    ]
   }
 ]

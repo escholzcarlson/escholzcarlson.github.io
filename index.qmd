@@ -7,11 +7,29 @@ about:
   - icon: github
     text: Github
     href: https://github.com/escholzcarlson
+  - icon: linkedin
+    text: LinkedIn
+    href: https://www.linkedin.com/in/eva-scholz-carlson-b8ba96225/
     
 ---
 
-**PhD Student at the University of British Columbia**
+Eva is a PhD Student at the University of British Columbia researching sex differences in neuronal metabolism. She's currently fascinated by how neurons are able to meet the metabolic demand of maintaining long structures and high synaptic and peptidergic activity. Outside of lab, you can find her composing music or playing cello, and doing Brazilian Jiu Jitsu.
 
-#### Education:
+
+
+#### **Education:**
 
 Barnard College of Columbia University, B.A. in Biochemistry, 2024
+
+
+
+
+#### **Research experience:**
+
+*Research Assistant*, Fernández Lab, Barnard College
+
+*Research Associate*, Fernández Lab, Indiana University Bloomington
+
+*Research Technician*, Ribeiro Lab, Champalimaud Institute for the Unknown, Portugal
+
+*PhD Student*, Rideout Lab, University of British Columbia

@@ -1,5 +1,14 @@
 ---
-title: "publications"
-format: html
+title: "Publications"
+listing:
+  contents:
+    - "SLP316_paper.qmd"
+    - "PDF_paper.qmd"
+  type: default
 ---
 
+::: {.callout-note}
+
+Page last updated December 2026
+
+:::

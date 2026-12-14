@@ -1,0 +1,6 @@
+---
+title: "Fernández Lab"
+format: html
+---
+
+![SLP316 neurons in 1 day old male fly](images/merged_s007_b1_male_1day_SLP316xGFP.jpg)

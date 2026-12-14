@@ -1,5 +1,12 @@
 ---
-title: "labs"
+title: "Labs"
 format: html
 ---
+
+| Lab | Location | Dates | 
+|:---------:|:-----:|:------:|
+| [Rideout Lab](https://rideoutlab.weebly.com) | Univeristy of British Columbia | September 2026 - Present  |
+| [Ribeiro Lab](https://ribeirolab.org) | Champalimaud Institute for the Unknown, Portugal | January 2025 - July 2026  |
+| [Fernández Lab](https://fernandez.lab.indiana.edu) | Barnard College (NY), Indiana University | May 2021  - December 2024  |
+
 
